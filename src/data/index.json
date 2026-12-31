@@ -167,6 +167,13 @@
       "level": 65,
       "category": "tool",
       "description": "I've scripted gameplay mechanics, managed 3D asset pipelines, and designed interactive virtual environments during my studies."
+    },
+    {
+      "id": "26",
+      "title": "Docker",
+      "level": 75,
+      "category": "tool",
+      "description": "I've used Docker to containerize services and spin up consistent local development environments for database-backed applications."
     }
   ]
 }

@@ -3,7 +3,7 @@ import experience from "../../data/experience";
 import Timeline from "../../Components/Timeline";
 import {NavLink} from "react-router-dom";
 import { Download } from "lucide-react";
-import resumePdf from "../../data/Flinchum, Alex - Resume.pdf";
+import resumePdf from "../../data/Flinchum, Alexander - Resume.pdf";
 
 export default function ExperienceSection() {
 
@@ -30,7 +30,7 @@ export default function ExperienceSection() {
                         </h3>
 
                         <span className="experience-section-buttons">
-                            <a href={resumePdf} download="Flinchum, Alex - Resume.pdf" className="btn btn-alt"><Download /> <span>Download CV</span></a>
+                            <a href={resumePdf} download="Flinchum, Alexander - Resume.pdf" className="btn btn-alt"><Download /> <span>Download CV</span></a>
                         </span>
                     </div>
 

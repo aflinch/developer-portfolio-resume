@@ -59,6 +59,18 @@
       "end": "May 2026",
       "category": "work",
       "description": "Managed automated testing integration within GM’s DaaS Java/Spring Boot platform, increasing automated regression coverage from 35% to 90% and reducing manual QA validation effort by 40% across release cycles.\nBuilt and maintained backend services and IMOS API integrations in Java, .NET, React, and GraphQL, leveraging Copilot to support 500+ plant users across 100+ facilities managing equipment metadata and node relationships.\nSpearheaded the adoption of reusable GraphQL query and service integration patterns adopted across 3+ manufacturing business units, improving backend data retrieval consistency and accelerating API onboarding for new teams by 25%.\nExecuted post-deployment validation scripts for 10+ services during a RedHat OpenShift migration, directly contributing to maintaining 99%+ production uptime and stability."
+    },
+    {
+      "id": "6",
+      "title": "M.S. in Data Science",
+      "org": "BOSTON UNIVERSITY",
+      "location": "Boston, MA",
+      "tags": ["Python", "Machine Learning"],
+      "level": 0,
+      "start": "January 2027",
+      "end": "Present",
+      "category": "school",
+      "description": "Pursuing a Master of Science in Data Science with expected graduation in May 2028.\nCoursework includes Mathematical Foundations of Data Science, Machine Learning Fundamentals, Data Management at Scale, Advanced Machine Learning & AI, and Experimental Design & Causality."
     }
   ]
 }

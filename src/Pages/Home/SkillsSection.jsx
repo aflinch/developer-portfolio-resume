@@ -9,7 +9,7 @@ import {
 import {
     SiPostgresql, SiJavascript, SiGraphql, SiDotnet,
     SiSpringboot, SiTypescript, SiCplusplus, SiMongodb,
-    SiUnrealengine
+    SiUnrealengine, SiDocker
 } from "react-icons/si";
 import { VscAzure, VscSymbolMethod} from "react-icons/vsc";
 
@@ -49,7 +49,8 @@ export default function SkillsSection() {
         "Unreal Engine": SiUnrealengine,
         "MongoDB": SiMongodb,
         "Azure": VscAzure,
-        "Jira": FaJira
+        "Jira": FaJira,
+        "Docker": SiDocker
     };
 
     const categories = ["all", "frontend", "backend", "framework", "tool"];

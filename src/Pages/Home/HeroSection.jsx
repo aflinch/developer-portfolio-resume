@@ -5,7 +5,7 @@ import { FaLinkedin } from "react-icons/fa6";
 import { ArrowRight, Download } from "lucide-react";
 import {TypewriterTitle} from "../../Function/TypeWriter";
 import heroSectionImg from "../../data/img/hero-section-img.webp";
-import resumePdf from "../../data/Flinchum, Alex - Resume.pdf";
+import resumePdf from "../../data/Flinchum, Alexander - Resume.pdf";
 
 const titles = ["Full-Stack Developer", "Gameplay Designer", "Software-Test Engineer"];
 
@@ -54,7 +54,7 @@ export default function HeroSection() {
                         className="btn btn-primary">
                         <span>Contact Me</span> <ArrowRight />
                     </NavLink>
-                    <a href={resumePdf} download="Flinchum, Alex - Resume.pdf" className="btn btn-primary"><Download /> <span>Download CV</span></a>
+                    <a href={resumePdf} download="Flinchum, Alexander - Resume.pdf" className="btn btn-primary"><Download /> <span>Download CV</span></a>
                 </span>
                 <span className="hero-section-links">
                     <a href="https://www.linkedin.com/in/alexflinchum/" className="link" target="_blank" rel="noopener noreferrer">

@@ -31,6 +31,14 @@
       "tags": ["GO", "GraphQL", "MongoDB", "Azure"],
       "description": "A high-performance backend API featuring a single-endpoint GraphQL architecture to eliminate over-fetching for rapid MongoDB document retrieval of workout data.",
       "url": "https://github.com/aflinch/fitquest-backend"
+    },
+    {
+      "id": "5",
+      "src": "https://alexanderportfolioassets.blob.core.windows.net/images/project-5.png",
+      "title": "Book Search API",
+      "tags": ["Java", "SpringBoot", "PostgreSQL", "Docker"],
+      "description": "Built a Dockerized Spring Boot REST API for a PostgreSQL book catalog with full-text search, ranked results, filtering, pagination, and insights endpoints.",
+      "url": "https://github.com/aflinch/book-search"
     }
   ]
 }
